@@ -1,0 +1,7 @@
+/* Styles for the deployments page */
+.pill-deploy { background: #dbeafe; color: #1d4ed8; }
+.pill-rollback { background: #ffedd5; color: #c2410c; }
+.rollback-row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+.rollback-row input { width: 320px; margin-bottom: 0; }
+.btn.warn { background: #ea580c; }
+.btn.warn:hover { background: #c2410c; }
